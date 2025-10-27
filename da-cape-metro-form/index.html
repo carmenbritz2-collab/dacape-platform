@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>DA Cape Metro — Social Media Platform & Activities</title>
+<meta name="description" content="Capture DA Cape Metro constituency & ward social media activity.">
+<style>
+:root{--brand:#1656a3;--ink:#0f172a;--muted:#64748b;--card:#fff;--border:#e2e8f0;--bg:#f6f8fb}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:var(--bg);color:var(--ink)}
+header{background:var(--brand);color:#fff;padding:14px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header img{width:72px;height:72px;object-fit:cover;background:#fff;border-radius:12px;padding:6px;border:2px solid #fff}
+main{max-width:1100px;margin:16px auto 120px;padding:0 16px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px;margin:12px 0}
+h1,h2,h3{margin:0}
+label{display:block;font-weight:600;margin-bottom:6px}
+input[type=text],input[type=tel],textarea{width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:#fff}
+textarea{min-height:80px;resize:vertical}
+.checkrow{display:flex;flex-wrap:wrap;gap:14px 18px}
+.checkrow label{font-weight:500}
+.btn{appearance:none;border:1px solid var(--border);background:#fff;color:#000;padding:10px 14px;border-radius:10px;font-weight:600;cursor:pointer}
+.btn.primary{background:var(--brand);color:#fff;border-color:transparent}
+.small{font-size:.85rem}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(12,1fr)}.col-12{grid-column:span 12}.col-8{grid-column:span 8}.col-6{grid-column:span 6}.col-4{grid-column:span 4}.col-3{grid-column:span 3}.col-2{grid-column:span 2}
+fieldset{border:1px dashed var(--border);border-radius:12px;padding:12px}legend{padding:0 8px;color:#e2e8f0;font-weight:700;background:var(--brand);border-radius:999px}
+hr{border:none;border-top:1px solid var(--border);margin:10px 0}
+.notice{background:#eef6ff;border:1px solid #c7defc;color:#0b3a75;padding:8px 10px;border-radius:8px}
+@media print{header{background:#fff;color:#000}header img{border-color:#000} .btn,.notice{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <!-- Put logo.jpg next to this file to show your DA artwork; fallback is a small DA mark -->
+  <img alt="DA Logo" src="logo.jpg"
+       onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 72 72%22><rect width=%2272%22 height=%2272%22 rx=%2212%22 fill=%22%231656a3%22/><text x=%2236%22 y=%2244%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2234%22 fill=%22white%22>DA</text></svg>'">
+  <div>
+    <h1>DA Cape Metro — Social Media Platform & Activities</h1>
+    <div class="small">Notes • Validations • Printable Summary • Netlify Forms capture (no setup)</div>
+  </div>
+</header>
+
+<main>
+  <div class="card notice small">
+    This form saves every submission to <strong>Netlify → Forms</strong> for this site.
+    You can export CSV anytime, or connect Google Sheets via Zapier/Make for auto-sync.
+  </div>
+
+  <!-- *********** MAIN FORM (Netlify Forms) *********** -->
+  <form name="da-cape-metro-social" method="POST" data-netlify="true" netlify-honeypot="trap" class="card" id="daForm">
+    <!-- Netlify Forms needs a hidden input with the form name -->
+    <input type="hidden" name="form-name" value="da-cape-metro-social" />
+    <p style="display:none"><label>Do not fill <input name="trap"></label></p>
+
+    <h2>Constituency Information</h2>
+    <div class="grid">
+      <div class="col-6">
+        <label>Constituency Name *</label>
+        <input type="text" name="Constituency Name" required/>
+      </div>
+      <div class="col-6">
+        <label>Notes</label>
+        <textarea name="Constituency Notes"></textarea>
+      </div>
+
+      <div class="col-4"><label>Constituency Head — Name &amp; Surname</label><input type="text" name="Head Name"/></div>
+      <div class="col-2"><label>Head Contact Number</label><input type="tel" name="Head Phone" pattern="^[0-9 +()-]{{5,}}$" /></div>
+
+      <div class="col-4"><label>Constituency Chairperson — Name &amp; Surname</label><input type="text" name="Chair Name"/></div>
+      <div class="col-2"><label>Chair Contact Number</label><input type="tel" name="Chair Phone" pattern="^[0-9 +()-]{{5,}}$" /></div>
+
+      <div class="col-4"><label>Constituency Coordinator — Name &amp; Surname</label><input type="text" name="Coordinator Name"/></div>
+      <div class="col-2"><label>Coordinator Contact Number</label><input type="tel" name="Coordinator Phone" pattern="^[0-9 +()-]{{5,}}$" /></div>
+    </div>
+
+    <fieldset style="margin-top:10px">
+      <legend>Constituency-level Socials</legend>
+      <div class="grid">
+        <div class="col-12"><strong>Head</strong></div>
+        <div class="col-12 checkrow">
+          <label><input type="checkbox" name="Head WhatsApp" value="Yes"> WhatsApp</label>
+          <label><input type="checkbox" name="Head TikTok" value="Yes"> Personal TikTok</label>
+          <label><input type="checkbox" name="Head Facebook" value="Yes"> Personal Facebook</label>
+          <label><input type="checkbox" name="Head Ward Facebook" value="Yes"> Ward Facebook</label>
+          <label><input type="checkbox" name="Head Instagram" value="Yes"> Personal Instagram</label>
+          <label><input type="checkbox" name="Head Following CoCT" value="Yes"> Following CoCT Metro FB Page</label>
+        </div>
+
+        <div class="col-12"><strong>Chairperson</strong></div>
+        <div class="col-12 checkrow">
+          <label><input type="checkbox" name="Chair WhatsApp" value="Yes"> WhatsApp</label>
+          <label><input type="checkbox" name="Chair TikTok" value="Yes"> Personal TikTok</label>
+          <label><input type="checkbox" name="Chair Facebook" value="Yes"> Personal Facebook</label>
+          <label><input type="checkbox" name="Chair Ward Facebook" value="Yes"> Ward Facebook</label>
+          <label><input type="checkbox" name="Chair Instagram" value="Yes"> Personal Instagram</label>
+          <label><input type="checkbox" name="Chair Following CoCT" value="Yes"> Following CoCT Metro FB Page</label>
+        </div>
+
+        <div class="col-12"><strong>Coordinator</strong></div>
+        <div class="col-12 checkrow">
+          <label><input type="checkbox" name="Coordinator WhatsApp" value="Yes"> WhatsApp</label>
+          <label><input type="checkbox" name="Coordinator TikTok" value="Yes"> Personal TikTok</label>
+          <label><input type="checkbox" name="Coordinator Facebook" value="Yes"> Personal Facebook</label>
+          <label><input type="checkbox" name="Coordinator Ward Facebook" value="Yes"> Ward Facebook</label>
+          <label><input type="checkbox" name="Coordinator Instagram" value="Yes"> Personal Instagram</label>
+          <label><input type="checkbox" name="Coordinator Following CoCT" value="Yes"> Following CoCT Metro FB Page</label>
+        </div>
+      </div>
+    </fieldset>
+
+    <hr>
+    <h2>Ward Information</h2>
+    <div class="grid">
+      <div class="col-3"><label>Ward Number *</label><input type="text" name="Ward Number" required/></div>
+      <div class="col-9"><label>Ward Notes</label><textarea name="Ward Notes"></textarea></div>
+
+      <div class="col-4">
+        <label>Ward Councillor — Name &amp; Surname</label><input type="text" name="Ward Councillor Name"/>
+        <label class="small">Contact Number</label><input type="tel" name="Ward Councillor Phone" pattern="^[0-9 +()-]{{5,}}$" />
+        <div class="checkrow small">
+          <label><input type="checkbox" name="Ward Councillor WhatsApp" value="Yes"> WhatsApp</label>
+          <label><input type="checkbox" name="Ward Councillor TikTok" value="Yes"> Personal TikTok</label>
+          <label><input type="checkbox" name="Ward Councillor Facebook" value="Yes"> Personal Facebook</label>
+          <label><input type="checkbox" name="Ward Councillor Ward Facebook" value="Yes"> Ward Facebook</label>
+          <label><input type="checkbox" name="Ward Councillor Instagram" value="Yes"> Personal Instagram</label>
+          <label><input type="checkbox" name="Ward Councillor Following CoCT" value="Yes"> Following CoCT Metro FB Page</label>
+        </div>
+      </div>
+
+      <div class="col-4">
+        <label>PR Councillor — Name &amp; Surname</label><input type="text" name="PR Councillor Name"/>
+        <label class="small">Contact Number</label><input type="tel" name="PR Councillor Phone" pattern="^[0-9 +()-]{{5,}}$" />
+        <div class="checkrow small">
+          <label><input type="checkbox" name="PR Councillor WhatsApp" value="Yes"> WhatsApp</label>
+          <label><input type="checkbox" name="PR Councillor TikTok" value="Yes"> Personal TikTok</label>
+          <label><input type="checkbox" name="PR Councillor Facebook" value="Yes"> Personal Facebook</label>
+          <label><input type="checkbox" name="PR Councillor Ward Facebook" value="Yes"> Ward Facebook</label>
+          <label><input type="checkbox" name="PR Councillor Instagram" value="Yes"> Personal Instagram</label>
+          <label><input type="checkbox" name="PR Councillor Following CoCT" value="Yes"> Following CoCT Metro FB Page</label>
+        </div>
+      </div>
+
+      <div class="col-4">
+        <label>Ward Chairperson — Name &amp; Surname</label><input type="text" name="Ward Chair Name"/>
+        <label class="small">Contact Number</label><input type="tel" name="Ward Chair Phone" pattern="^[0-9 +()-]{{5,}}$" />
+        <div class="checkrow small">
+          <label><input type="checkbox" name="Ward Chair WhatsApp" value="Yes"> WhatsApp</label>
+          <label><input type="checkbox" name="Ward Chair TikTok" value="Yes"> Personal TikTok</label>
+          <label><input type="checkbox" name="Ward Chair Facebook" value="Yes"> Personal Facebook</label>
+          <label><input type="checkbox" name="Ward Chair Ward Facebook" value="Yes"> Ward Facebook</label>
+          <label><input type="checkbox" name="Ward Chair Instagram" value="Yes"> Personal Instagram</label>
+          <label><input type="checkbox" name="Ward Chair Following CoCT" value="Yes"> Following CoCT Metro FB Page</label>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
+      <button class="btn primary" type="submit">Submit</button>
+      <button class="btn" type="button" onclick="window.print()">Print</button>
+    </div>
+  </form>
+
+  <div class="card small">
+    <strong>How to see submissions:</strong> Netlify → site → <em>Forms</em> → <em>da-cape-metro-social</em>.  
+    Use “Export CSV” or connect “Google Sheets” via Zapier/Make for automatic syncing.
+  </div>
+</main>
+</body>
+</html>
